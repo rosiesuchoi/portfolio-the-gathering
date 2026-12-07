@@ -224,7 +224,7 @@ Each artifact now has its real link, stack, write-up and picture in `src/models/
 - Artifact 4, Stitch Survival: replaced the Document Organizer placeholder. It links to the playable Roblox game (the game isn't a web page, so there is no screenshot and the picture mock is shown) and has a personal "What I learned" note.
 - Artifact 5, MTG at UWT: replaced the K-Beauty Matcher placeholder. It links to the club site, with a screenshot, an updated write-up (favorite-set themes, openings and Easter eggs, the Watch section, Scryfall binder art) and the project reflection.
 
-Project entries can now set `reflection` (a personal note shown in a highlighted box, with paragraph breaks kept) and `reflectionTitle` (its heading, "The hardest part" by default). `liveNote` replaces the "coming soon" text for projects that will never have a web page.
+Project entries can now set `reflection` (a personal note shown in a highlighted box) and `reflectionTitle` (its heading, "The hardest part" by default). `reflection` is either one string or a list of parts; with a list the box shows "Part 1 of N" with Back / Next part buttons so visitors page through it (artifact 5 uses four parts, the last one being a short note about being sick that week). `liveNote` replaces the "coming soon" text for projects that will never have a web page.
 
 22. Artifact 5 rename
 

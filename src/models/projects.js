@@ -97,12 +97,15 @@ export const PROJECTS = {
     liveUrl: 'https://rosiesuchoi.github.io/UWT_TheGathering/',
     repoUrl: null,
     screenshot: 'projects/mtg-at-uwt.jpg',
-    reflection:
+    // Shown one part at a time with Back / Next buttons.
+    reflection: [
       'For Artifact 5 I tried something bigger than I had built before: a showcase site for our brand new Commander club where a 3D deck shuffles and deals seven cards onto a table, and each card is a link to part of the club. ' +
-      'I worked with Claude Code in eight phases, from discovery and three design concepts through QA and deployment, and approved each step before the next one started. A CLAUDE.md file held the rules and a log recorded every session.\n\n' +
+        'I worked with Claude Code in eight phases, from discovery and three design concepts through QA and deployment, and approved each step before the next one started. A CLAUDE.md file held the rules and a log recorded every session.',
       'The hardest part was making the 3D cards land exactly on real, clickable page elements. The fix was a hybrid: only the flying deck is three.js, and the cards on the table are ordinary HTML, so they stay sharp and work with a keyboard and screen reader. ' +
-      'QA taught me to trust measurements over guesses. One fade-in on the headline was costing phones two seconds, and the first fix I believed in turned out not to help.\n\n' +
+        'QA taught me to trust measurements over guesses. One fade-in on the headline was costing phones two seconds, and the first fix I believed in turned out not to help.',
       'Deployment was messier than the build. I went from GitHub Pages to Vercel and back before it worked. The site is live, but not finished: the member cards are still placeholders, and it has not been tested on a real phone yet.',
+      'This week I got really sick, so I was mainly resting.',
+    ],
   },
 };
 

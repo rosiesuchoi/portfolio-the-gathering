@@ -120,6 +120,51 @@ function SiteMock({ card, project }) {
   );
 }
 
+/**
+ * Personal note about the project, styled like a comment. A project's `reflection` is either one
+ * string or a list of parts; with several parts the visitor pages through them with Back / Next.
+ */
+function ReflectionNote({ project }) {
+  const parts = Array.isArray(project.reflection) ? project.reflection : [project.reflection];
+  const [index, setIndex] = useState(0);
+  const paged = parts.length > 1;
+
+  return (
+    <section aria-label="A note from Rosie" className="rounded-xl border-2 border-amber-400 bg-amber-50 p-4 shadow-inner">
+      <h3 className="text-sm font-bold uppercase tracking-widest text-amber-900 mb-2 flex items-center gap-2">
+        <span aria-hidden="true">💬</span> {project.reflectionTitle ?? 'The hardest part'}
+        {paged && <span className="ml-auto text-xs font-sans tracking-normal normal-case text-amber-800">Part {index + 1} of {parts.length}</span>}
+      </h3>
+      <blockquote className="text-sm md:text-base leading-relaxed text-stone-800 italic whitespace-pre-line">
+        {parts[index]}
+      </blockquote>
+      <div className="mt-3 flex items-center justify-between gap-3">
+        <p className="text-xs font-bold text-amber-900">— Rosie</p>
+        {paged && (
+          <div className="flex gap-2">
+            <button
+              type="button"
+              disabled={index === 0}
+              onClick={() => setIndex(i => i - 1)}
+              className="px-3 py-1 rounded bg-amber-200 hover:bg-amber-300 text-amber-950 text-xs font-bold transition-colors disabled:opacity-40 disabled:cursor-not-allowed focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-900"
+            >
+              ← Back
+            </button>
+            <button
+              type="button"
+              disabled={index === parts.length - 1}
+              onClick={() => setIndex(i => i + 1)}
+              className="px-3 py-1 rounded bg-amber-700 hover:bg-amber-800 text-white text-xs font-bold transition-colors disabled:opacity-40 disabled:cursor-not-allowed focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-900"
+            >
+              Next part →
+            </button>
+          </div>
+        )}
+      </div>
+    </section>
+  );
+}
+
 /** Details for a project artifact: site mock, stack, description and links. */
 export default function ProjectModal({ card, project, onClose }) {
   useEffect(() => {
@@ -194,17 +239,7 @@ export default function ProjectModal({ card, project, onClose }) {
             </section>
 
             {/* Personal note about the project, styled like a comment */}
-            {project.reflection && (
-              <section aria-label="A note from Rosie" className="rounded-xl border-2 border-amber-400 bg-amber-50 p-4 shadow-inner">
-                <h3 className="text-sm font-bold uppercase tracking-widest text-amber-900 mb-2 flex items-center gap-2">
-                  <span aria-hidden="true">💬</span> {project.reflectionTitle ?? 'The hardest part'}
-                </h3>
-                <blockquote className="text-sm md:text-base leading-relaxed text-stone-800 italic whitespace-pre-line">
-                  {project.reflection}
-                </blockquote>
-                <p className="mt-2 text-xs font-bold text-amber-900">— Rosie</p>
-              </section>
-            )}
+            {project.reflection && <ReflectionNote project={project} />}
 
             <section className="flex flex-wrap gap-3 pt-1">
               {project.liveUrl ? (
