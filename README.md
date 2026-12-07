@@ -209,3 +209,23 @@ The five Artifact cards are projects. Each has an ability costing one mana of a 
 19. 3D parallax
 
 `useMouseParallax` publishes the mouse position as `--mx` / `--my` CSS variables on the app root. The background layers and light blobs drift at different depths, battlefield cards, the hand, the command zone and the library pile tilt toward the mouse, the hover preview has a moving glare, and the project mock tilts in 3D. All of it is disabled when the user prefers reduced motion.
+
+
+20. Deployment on GitHub Pages
+
+The site is built and published by a GitHub Actions workflow (`.github/workflows/deploy.yml`) on every push to `main`: it installs dependencies, runs `npm run build` and deploys `dist/`. The repository's Pages source is set to "GitHub Actions", so the live site at https://rosiesuchoi.github.io/portfolio-the-gathering/ works without any local server. `vite.config.js` uses `base: './'` so asset paths work under the Pages sub-path.
+
+21. Real project data for all five artifacts
+
+Each artifact now has its real link, stack, write-up and picture in `src/models/projects.js`:
+- Artifact 1, Portfolio Site: this site, linked to its GitHub repository.
+- Artifact 2, Muse Coach: replaced the EV Optimizer placeholder; live site plus a people-free screenshot.
+- Artifact 3, Resume Forge: replaced the Board State Analyzer placeholder; live site plus a screenshot. It keeps the puzzle effect on its card.
+- Artifact 4, Stitch Survival: replaced the Document Organizer placeholder. It links to the playable Roblox game (the game isn't a web page, so there is no screenshot and the picture mock is shown) and has a personal "What I learned" note.
+- Artifact 5, MTG at UWT: replaced the K-Beauty Matcher placeholder. It links to the club site, with a screenshot, an updated write-up (favorite-set themes, openings and Easter eggs, the Watch section, Scryfall binder art) and the project reflection.
+
+Project entries can now set `reflection` (a personal note shown in a highlighted box, with paragraph breaks kept) and `reflectionTitle` (its heading, "The hardest part" by default). `liveNote` replaces the "coming soon" text for projects that will never have a web page.
+
+22. Artifact 5 rename
+
+The card for artifact 5 became "MTG at UWT". Its +1/+1 counter ability is unchanged, but the internal names were renamed to match: `CARD_IDS.MTG_AT_UWT` and the `CLUB_BUFF` trigger.
