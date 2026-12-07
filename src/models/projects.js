@@ -104,7 +104,7 @@ export const PROJECTS = {
       'The hardest part was making the 3D cards land exactly on real, clickable page elements. The fix was a hybrid: only the flying deck is three.js, and the cards on the table are ordinary HTML, so they stay sharp and work with a keyboard and screen reader. ' +
         'QA taught me to trust measurements over guesses. One fade-in on the headline was costing phones two seconds, and the first fix I believed in turned out not to help.',
       'Deployment was messier than the build. I went from GitHub Pages to Vercel and back before it worked. The site is live, but not finished: the member cards are still placeholders, and it has not been tested on a real phone yet.',
-      'This week I got really sick, so I was mainly resting.',
+      'This week I got really sick, so I was mainly resting. I still got some work done on the club site with Claude Code: I added animated openings and Easter eggs for the Spider-Man, Edge of Eternities, Lorwyn Eclipsed, Avatar: The Last Airbender and Secrets of Strixhaven themes, and kept updating the MTG @ UWT site along the way.',
     ],
   },
 };
