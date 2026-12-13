@@ -97,6 +97,7 @@ export const PROJECTS = {
     liveUrl: 'https://rosiesuchoi.github.io/UWT_TheGathering/',
     repoUrl: null,
     screenshot: 'projects/mtg-at-uwt.jpg',
+    reflectionTitle: 'Weekly Journal',
     // Shown one part at a time with Back / Next buttons.
     reflection: [
       'For Artifact 5 I tried something bigger than I had built before: a showcase site for our brand new Commander club where a 3D deck shuffles and deals seven cards onto a table, and each card is a link to part of the club. ' +
