@@ -88,7 +88,8 @@ export const PROJECTS = {
     details: [
       'Click the deck and it shuffles and deals seven cards onto a table. Each card leads to part of the club: what it is, the Thursday and Friday game nights, who is at the table, the weekly raffle and the end-of-quarter deck giveaway, and one open card for you.',
       'Only the flying deck is three.js. The cards on the table are ordinary HTML, so they stay sharp and work with a keyboard and a screen reader.',
-      'Visitors can pick a favorite Magic set and the whole site takes on its colors and mood, with its own animated opening and small Easter eggs that pop up every 20 seconds. There are fifteen themes, and the officer cards wear commanders from whichever set is picked.',
+      'Visitors can pick a favorite Magic set and the whole site takes on its colors and mood, with its own animated opening and small Easter eggs that pop up every 20 seconds. There are fourteen themes, and the officer cards wear commanders from whichever set is picked.',
+      'Club officers can edit the site through an officer panel that saves each change as a GitHub commit.',
       'There is also a Watch section for club videos that loads nothing from YouTube until a visitor presses play, and the member binder uses real card art from Scryfall.',
       'I built it with Claude Code in phases, from discovery and three design concepts through QA and deployment, approving each step before the next one started. A CLAUDE.md file held the rules and a log recorded every session.',
       'It is live but still growing: the officers\' favorite commanders and photos are still to come, and it has not been tested on a real phone yet.',
@@ -106,6 +107,8 @@ export const PROJECTS = {
         'QA taught me to trust measurements over guesses. One fade-in on the headline was costing phones two seconds, and the first fix I believed in turned out not to help.',
       'Deployment was messier than the build. I went from GitHub Pages to Vercel and back before it worked. The site is live, but not finished: the member cards are still placeholders, and it has not been tested on a real phone yet.',
       'This week I got really sick, so I was mainly resting. I still got some work done on the club site with Claude Code: I added animated openings and Easter eggs for the Spider-Man, Edge of Eternities, Lorwyn Eclipsed, Avatar: The Last Airbender and Secrets of Strixhaven themes, and kept updating the MTG @ UWT site along the way.',
+      'I built the website for a brand new Magic: The Gathering club at UW Tacoma, working with Claude Code as my agent from the first discovery prompt to the last deploy. The goal was a page that makes you want to come to the club within ten seconds: a foil card you click, a deck that shuffles and deals onto a lit 3D table, and every section drawn as a playing card. What started as seven sections grew, at the club\'s request, into an officer panel that saves edits as a GitHub commit, stand-in card art for members, and fourteen favorite-set themes, every one of them with its own opening and Easter eggs.\n\n' +
+        'The biggest lesson was that the plan and the log mattered as much as the code. Breaking the work into phases, approving each one with screenshots before it went live, and writing every decision into CLAUDE.md kept a long project steerable. The hardest calls were about other people\'s work: when the club asked for the Enterprise, Thor\'s hammer or the Ninja Turtles, we drew our own versions and wrote down why. Not everything worked the first time; the Spider-Man opening took six takes before we landed on one that fit.',
     ],
   },
 };
